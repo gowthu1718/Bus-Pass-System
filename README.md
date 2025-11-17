@@ -1,56 +1,62 @@
-# Bus Pass Application System
+# Cyber Crime Reporting System
 
-## How to Apply for a Bus Pass
+## Overview
+A Django-based web application for reporting and managing cyber crime incidents, particularly those involving online identification theft, phishing, and related digital frauds.
+
+## Features
+- User registration and authentication
+- Secure reporting of cyber crime incidents
+- User dashboard for tracking personal reports
+- Admin interface for managing and investigating reports
+- Search and filter functionality for reports
+- Responsive web design
+
+## How to Report a Cyber Crime
 
 ### Prerequisites
-- You must be a registered user
-- Valid ID proof
-- Recent photograph
-- Proof of address
+- Valid email address
+- Detailed information about the incident
+- Any available evidence (screenshots, URLs, etc.)
 
-### Available Pass Types and Pricing
-1. Daily Pass - ₹50 (1 day validity)
-2. Weekly Pass - ₹300 (7 days validity)
-3. Monthly Pass - ₹1,000 (30 days validity)
-4. Quarterly Pass - ₹2,500 (90 days validity)
-5. Yearly Pass - ₹9,000 (365 days validity)
+### Supported Crime Types
+1. Identity Theft
+2. Phishing Attacks
+3. Online Fraud
+4. Data Breaches
+5. Cyber Stalking
+6. Other Digital Crimes
 
-### Application Process
+### Reporting Process
 
 1. **Register/Login**
-   - Visit the website and register with your details
-   - Provide your email, phone number, and address
-   - Upload your ID proof
+   - Visit the website and create an account
+   - Provide your email and basic information
+   - Verify your email if required
 
-2. **Apply for Pass**
+2. **Submit Report**
    - Log in to your account
-   - Click on "Apply for Bus Pass"
-   - Select your desired pass type
-   - Review the pass details and pricing
-   - Click "Proceed to Payment"
+   - Click on "Report Cyber Crime"
+   - Select the type of crime
+   - Provide detailed description and evidence
+   - Submit the report
 
-3. **Payment**
-   - Enter your payment details
-   - Complete the payment process
-   - Your pass will be activated immediately after successful payment
-
-4. **Using Your Pass**
-   - Your pass will be available in your dashboard
-   - Download or take a screenshot of your pass
-   - Carry your pass and ID proof while traveling
+3. **Track Your Report**
+   - View your reports in the dashboard
+   - Check status updates from administrators
+   - Receive notifications on progress
 
 ### Important Notes
-- Pass validity starts from the date of activation
-- Passes are non-transferable and non-refundable
-- Always carry a valid ID proof along with the pass
-- The pass can be verified by bus conductors using the pass number
+- All reports are treated confidentially
+- Provide as much detail as possible for effective investigation
+- False reports may have legal consequences
+- Reports are reviewed by authorized personnel
 
 ### Need Help?
-- For any queries or support, please contact our help desk
-- Check your pass status in the dashboard
-- You can view all your active and expired passes in your account
+- Contact our support team for assistance
+- Check report status in your dashboard
+- View all your submitted reports in your account
 
 ### Technical Requirements
 - Modern web browser (Chrome, Firefox, Safari, Edge)
-- Stable internet connection for application process
-- Image files in JPG/PNG format for documents
+- Stable internet connection
+- Support for file uploads (images, documents)
